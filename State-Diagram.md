@@ -1,1 +1,1 @@
-zdfdfg
+![]( http://github.com/bvesperman/Sector67RaspberryPiAccessControl/Documentation/door-state-diagram.png )
